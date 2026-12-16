@@ -11,7 +11,6 @@ Dronový pilot, IT DevOps a síťař z jižní Moravy. Pod značkou **MMAS** dě
 ### Projekty
 
 - **Štít krajiny** - monitoring přírody a krajiny drony: https://stitkrajiny.mmas.cz
-- **PILOTER.PRO** - B2B platforma pro dronové piloty
 - **HA_BLAZE** - logika řízení kotle a topení v Home Assistantu
 - **kuma-n8n-proxmox-selfheal** - bezpečná samoléčba služeb: Uptime Kuma, n8n, Proxmox, Discord
 - **homelab-local-ca-caddy** - lokální CA a Caddy reverse proxy pro HTTPS na .lan jménech
