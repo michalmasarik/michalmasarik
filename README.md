@@ -1,16 +1,22 @@
-## Hi there 👋
+## Ahoj, jsem Michal 👋
 
-<!--
-**michalmasarik/michalmasarik** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Dronový pilot, IT DevOps a síťař z jižní Moravy. Pod značkou **MMAS** dělám drony, UniFi sítě, infrastrukturu a elektroinstalace.
 
-Here are some ideas to get you started:
+### Čemu se věnuju
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🚁 Drony: pilot 12+ let, certifikáty A1/A3 a A2, školitel pilotů, podpora SORA
+- 🌐 Sítě a IT: Ubiquiti certifikovaný pro UniFi, DevOps, hardware
+- 🏠 Homelab: Proxmox, Home Assistant, n8n, Uptime Kuma, Discord alerty
+
+### Projekty
+
+- **Štít krajiny** - monitoring přírody a krajiny drony: https://stitkrajiny.mmas.cz
+- **PILOTER.PRO** - B2B platforma pro dronové piloty
+- **HA_BLAZE** - logika řízení kotle a topení v Home Assistantu
+- **kuma-n8n-proxmox-selfheal** - bezpečná samoléčba služeb: Uptime Kuma, n8n, Proxmox, Discord
+- **homelab-local-ca-caddy** - lokální CA a Caddy reverse proxy pro HTTPS na .lan jménech
+- **homelab-monitoring-kuma-discord** - monitoring s Uptime Kuma a Discordem
+
+### Kontakt
+
+🌍 https://www.mmas.cz
